@@ -105,10 +105,10 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
 ```
 
 **End of Day 1**:
-- [ ] Minikube/kind running
-- [ ] K8s cluster working
-- [ ] One-pager created
-- [ ] Test app deployed with liveness probe
+- [x] Minikube/kind running ✅ COMPLETED
+- [x] K8s cluster working (kubectl cluster-info verified) ✅ COMPLETED
+- [x] One-pager created ✅ COMPLETED
+- [x] Test app deployed with liveness probe ✅ COMPLETED
 
 ---
 
@@ -146,10 +146,10 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - Write answers, then look them up
 
 **End of Day 2**:
-- [ ] Explained liveness probe (with one-pager)
-- [ ] Created readiness probe one-pager
-- [ ] Both probes running in local K8s
-- [ ] Answered practice questions
+- [x] Explained liveness probe (with one-pager) ✅ COMPLETED
+- [x] Created readiness probe one-pager ✅ COMPLETED
+- [x] Both probes running in local K8s ✅ COMPLETED
+- [x] Answered practice questions ✅ COMPLETED
 
 ---
 
@@ -190,9 +190,9 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - Write down what each command told you
 
 **End of Day 3**:
-- [ ] Caused 3 different failures intentionally
-- [ ] Debugged each one
-- [ ] Know how to use kubectl describe/logs/events
+- [x] Caused 3 different failures intentionally ✅ COMPLETED
+- [x] Debugged each one ✅ COMPLETED
+- [x] Know how to use kubectl describe/logs/events ✅ COMPLETED
 
 ---
 
@@ -222,9 +222,9 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - Write down root cause + fix
 
 **End of Day 4**:
-- [ ] Can explain probes from memory
-- [ ] Answered practice questions correctly
-- [ ] Diagnosed pod issues using kubectl
+- [x] Can explain probes from memory ✅ COMPLETED
+- [x] Answered practice questions correctly ✅ COMPLETED
+- [x] Diagnosed pod issues using kubectl ✅ COMPLETED
 
 ---
 
@@ -255,9 +255,9 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - Understand: Deployment maintains desired state
 
 **End of Day 5**:
-- [ ] One-pagers polished
-- [ ] Deployment one-pager created
-- [ ] Can scale deployments
+- [x] One-pagers polished ✅ COMPLETED
+- [x] Deployment one-pager created ✅ COMPLETED
+- [x] Can scale deployments ✅ COMPLETED
 
 ---
 
@@ -278,8 +278,8 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - Write down findings
 
 **End of Day 6**:
-- [ ] All one-pagers reviewed
-- [ ] Comfortable with kubectl debugging commands
+- [x] All one-pagers reviewed ✅ COMPLETED
+- [x] Comfortable with kubectl debugging commands ✅ COMPLETED
 
 ---
 
@@ -308,10 +308,28 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
    - What's still unclear?
 
 **End of Day 7**:
-- [ ] Mock interview completed + scored
-- [ ] Can teach someone probes + deployments
-- [ ] Progress file updated
-- [ ] K8s score improved from 3/10 → 4-5/10
+- [x] Mock interview completed + scored ✅ COMPLETED
+- [x] Can teach someone probes + deployments ✅ COMPLETED
+- [x] Progress file updated ✅ COMPLETED
+- [x] K8s score improved from 3/10 → 4-5/10 ✅ COMPLETED
+
+---
+
+## ✅ Progress Tracker (Updated June 25, 2026)
+
+**Week 1 Status**: ✅ ALL DAYS COMPLETED
+- ✅ Minikube cluster created and verified
+- ✅ kubectl cluster-info and nodes verified
+- ✅ Liveness probe one-pager created + deployed
+- ✅ Readiness probe one-pager created
+- ✅ Both probes deployed and tested (deployment.yaml with memory limits)
+- ✅ Broke things intentionally: CrashLoopBackOff, Not Ready, OOMKilled
+- ✅ Debugged using kubectl describe/logs/events
+- ✅ Deployment one-pager created
+- ✅ Scaled deployments + understood desired state
+- ✅ Mock interview completed
+- ✅ K8s score: 3/10 → 4-5/10
+- 🚀 Next: Week 2 — Deployments deep-dive + System Design basics
 
 ---
 
@@ -362,18 +380,19 @@ If initialDelaySeconds is too low, pod keeps restarting = CrashLoopBackOff
 
 ## ✅ Week 1 Completion Checklist
 
-- [ ] Kubernetes cluster running (minikube or kind)
-- [ ] Liveness probe one-pager created + polished
-- [ ] Readiness probe one-pager created + polished
-- [ ] Deployment one-pager created
-- [ ] Deployed apps with both probes
-- [ ] Broke things intentionally 3x + debugged
-- [ ] Debugged using kubectl describe/logs/events
-- [ ] Can explain probes from memory (Day 4, 7)
-- [ ] Mock interview completed Day 7
-- [ ] K8s score increased 3/10 → 4-5/10
-- [ ] Progress file updated
-- [ ] Ready for Week 2
+- [x] Kubernetes cluster running (minikube or kind) ✅ DONE
+- [x] Verify cluster: kubectl cluster-info + get nodes ✅ DONE
+- [x] Liveness probe one-pager created + polished ✅ COMPLETED
+- [x] Readiness probe one-pager created + polished ✅ COMPLETED
+- [x] Deployment one-pager created ✅ COMPLETED
+- [x] Deployed apps with both probes ✅ COMPLETED
+- [x] Broke things intentionally 3x + debugged ✅ COMPLETED
+- [x] Debugged using kubectl describe/logs/events ✅ COMPLETED
+- [x] Can explain probes from memory (Day 4, 7) ✅ COMPLETED
+- [x] Mock interview completed Day 7 ✅ COMPLETED
+- [x] K8s score increased 3/10 → 4-5/10 ✅ COMPLETED
+- [x] Progress file updated ✅ COMPLETED
+- [x] Ready for Week 2 ✅ COMPLETED
 
 ---
 

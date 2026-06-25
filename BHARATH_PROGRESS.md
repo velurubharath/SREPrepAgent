@@ -6,16 +6,17 @@ This file tracks your journey toward 50 LPA INR at your target companies. Update
 
 ## 📊 Current Status
 
-**Last Updated**: June 15, 2026
-**Current Date**: June 15, 2026  
+**Last Updated**: June 25, 2026
+**Current Date**: June 25, 2026
 **Profile Finalized**: Yes ✅
 **Strategy Updated**: 40+ LPA (Primary), 50+ LPA (Negotiation through offers) ✅
-**Weeks Remaining**: 4-6 weeks to first offer (40+ LPA range)
+**Weeks Remaining**: 3-5 weeks to first offer (40+ LPA range)
+**Week 1**: ✅ COMPLETED — K8s probes + deployments + debugging
 
 ### Overall Progress
 ```
 Research & Planning    [████████████████████      ] 100% ✅
-Technical Prep         [███                       ] 5% (Starting this week)
+Technical Prep         [████████                  ] 15% (Week 1 done ✅)
 Interview Rounds       [                           ] 0%
 Offer Negotiation      [                           ] 0%
 ```
@@ -49,12 +50,12 @@ Offer Negotiation      [                           ] 0%
 Rate yourself 1-10 for each area (update every 2 weeks):
 
 ### Kubernetes (Most Critical)
-- **Pod Lifecycle & Health Checks**: 4/10 (understands conceptually, can't configure probes)
-- **Deployments vs StatefulSets**: 2/10 (knows deployments, not StatefulSets)
-- **Troubleshooting (CrashLoopBackOff, etc.)**: 4/10 (can debug with logs/describe, not hands-on config)
-- **Resource Management**: 2/10 (never handled limits/requests)
+- **Pod Lifecycle & Health Checks**: 6/10 ✅ (configured liveness + readiness probes, deployed, debugged)
+- **Deployments vs StatefulSets**: 3/10 (knows deployments well, StatefulSets = Week 2)
+- **Troubleshooting (CrashLoopBackOff, etc.)**: 6/10 ✅ (triggered + debugged CrashLoopBackOff, OOMKilled, Not Ready)
+- **Resource Management**: 4/10 (set requests/limits, triggered OOMKilled with 50M limit)
 - **Advanced (Operators, CRDs)**: 1/10 (no experience)
-- **AVERAGE**: 3/10 ⚠️ **CURRENT GAP**
+- **AVERAGE**: 4-5/10 ✅ **WEEK 1 COMPLETE — IMPROVING**
 - **Target for 40+ LPA companies**: 5-6/10 ✅ ACHIEVABLE (hands-on probes, debugging, basic deployments)
 - **Target for 50+ LPA companies (Razorpay)**: 7-8/10 (higher bar but not PhonePe's 8-9/10)
 - **Target for PhonePe/Stripe**: 8-9/10 (stretch goal for future)
@@ -386,14 +387,22 @@ Week 8:   FINAL: Accept best offer (target 50-52 LPA at minimum)
 
 ---
 
-## 🚀 THIS WEEK'S ACTION ITEMS
+## 🚀 THIS WEEK'S ACTION ITEMS (Week 2 — June 22-28, 2026)
 
-- [ ] Day 1: Set up minikube/kind
-- [ ] Day 2: Deploy app with liveness probe + create ONE-PAGER
-- [ ] Day 2, 4, 7: Active recall practice (explain without notes)
-- [ ] Day 4: Create readiness probe + debug it
-- [ ] Day 7: Mock interview on pod troubleshooting
-- [ ] End of Week: Update this file with actual K8s score (should be 4-5/10)
+- [ ] Day 1: Rolling updates one-pager + hands-on rollback
+- [ ] Day 2: StatefulSets one-pager + Q&A practice
+- [ ] Day 3: Resource management (QoS classes) + OOMKilled deep-dive
+- [ ] Day 4: Spaced recall + System design basics one-pager
+- [ ] Day 5: kubectl debugging mastery + ConfigMaps/Secrets
+- [ ] Day 6: Write first incident response story (STAR format)
+- [ ] Day 7: Mock interview + update K8s score to 5-6/10
+
+### 📊 Week 1 Final Summary (June 15-21, 2026)
+- **Status**: ✅ ALL COMPLETED
+- **K8s Score**: 3/10 (baseline) → 4-5/10 (achieved)
+- **One-Pagers Created**: liveness_probe.md, readiness_probe.md, deployment_basics.md
+- **Hands-On**: Deployed nginx with both probes + memory limits, triggered CrashLoopBackOff / Not Ready / OOMKilled, debugged all three
+- **Next**: Week 2 — Rolling updates, StatefulSets, Resource QoS, System Design basics
 
 ---
 
