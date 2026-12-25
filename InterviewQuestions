@@ -1,0 +1,193 @@
+1. Kubernetes and EKS
+Highest priority
+1. What is Kubernetes architecture? Explain the control plane and worker nodes.
+2. If you don't use EKS, how would you maintain and manage the Kubernetes control plane yourself?
+3. Have you heard of Rancher? How is Rancher used to manage Kubernetes clusters?
+4. What are the responsibilities of the Kubernetes API server?
+5. What is etcd, and what information does it store?
+6. How does the Kubernetes scheduler work?
+7. How are pod IP addresses allocated in EKS?
+8. How does Amazon VPC CNI work?
+9. What is the role of the aws-node DaemonSet?
+10. What is ipamd in Amazon VPC CNI?
+11. What happens when the number of pods increases significantly?
+12. How does EKS allocate IP addresses to newly created pods?
+13. What happens when the worker-node subnet runs out of IP addresses?
+14. How are IP addresses released when pods are deleted?
+15. Does deleting pods immediately release IP addresses back to the subnet?
+16. What is prefix delegation in Amazon VPC CNI?
+17. What is the purpose of WARM_IP_TARGET, WARM_ENI_TARGET, and MINIMUM_IP_TARGET?
+18. What is overlay networking?
+19. What is the difference between overlay and native pod networking?
+20. What types of CNI plugins are used in Kubernetes?
+21. Explain Amazon VPC CNI, Calico, Flannel, and Cilium.
+22. What is the difference between containerPort and targetPort?
+23. What is the difference between port, targetPort, and nodePort?
+24. How do you expose a Kubernetes service?
+25. Explain ClusterIP, NodePort, and LoadBalancer.
+26. What is Kubernetes Ingress?
+27. How does AWS Load Balancer Controller work with EKS?
+28. What happens when an HPA is not scaling even though CPU utilisation has crossed the threshold?
+29. What is the role of Metrics Server in HPA?
+30. Why are CPU and memory resource requests important for HPA?
+31. What is the difference between HPA and Cluster Autoscaler?
+32. What is Karpenter, and how does it differ from Cluster Autoscaler?
+33. How would you troubleshoot pods stuck in Pending state?
+34. How would you troubleshoot pods that are Running but not Ready?
+35. How would you troubleshoot a Kubernetes service that cannot reach its pods?
+36. How do you troubleshoot unhealthy targets behind an ALB?
+37. How do you collect metrics, logs, and traces from EKS?
+38. How do you use OpenTelemetry with EKS?
+39. How do you export Kubernetes telemetry to Dynatrace?
+40. What is the difference between node-level and pod-level monitoring?
+2. AWS networking, load balancing and architecture
+41. What is the difference between an Application Load Balancer and a Network Load Balancer?
+42. When would you use ALB versus NLB?
+43. How does an ALB route traffic to ECS or EKS workloads?
+44. What is the difference between instance and IP target types?
+45. How would you troubleshoot HTTP 503 errors from an ALB?
+46. How do health checks work in an ALB target group?
+47. How would you design a highly available three-tier application on AWS?
+48. How would you design an application to support 10,000 concurrent users?
+49. How would you configure VPC public and private subnets?
+50. How would you secure communication between ALB, ECS, and RDS?
+51. Why would you choose ECS Fargate instead of EKS?
+52. When would you choose EC2 instead of ECS or Lambda?
+53. How would you design a multi-AZ application?
+54. How would you design a multi-region disaster recovery architecture?
+55. How would you meet an RPO of 15 minutes and RTO of one hour?
+3. ECS, Lambda, SQS and Step Functions
+56. When would you choose ECS, EKS, Lambda, or Step Functions?
+57. How would you deploy a continuously running Java Spring Boot API?
+58. How would you process SQS messages using Lambda?
+59. When would you use ECS instead of Lambda for background processing?
+60. How would you process files uploaded to S3?
+61. How would you orchestrate multiple processing steps using Step Functions?
+62. How do retries and error handling work in Step Functions?
+63. How do you handle poison messages in SQS?
+64. What is a dead-letter queue?
+65. How does SQS visibility timeout work?
+66. How does maxReceiveCount work in an SQS redrive policy?
+67. How would you troubleshoot SQS messages that are not being processed?
+68. What does ApproximateAgeOfOldestMessage indicate?
+69. How would you identify whether Lambda concurrency is insufficient?
+70. How do you determine the correct Lambda concurrency?
+71. What is the difference between reserved and provisioned concurrency?
+72. Can you push a Docker image to AWS Lambda?
+73. How do you deploy a container-based Lambda function using ECR?
+74. What are the limitations of Lambda container images?
+75. How does the ECS deployment circuit breaker work?
+76. How would you roll back an unsuccessful ECS deployment?
+77. How would you handle a successful ECS deployment that fails application smoke tests?
+4. Terraform and Infrastructure as Code
+78. What is Terraform state?
+79. How does Terraform remote state work?
+80. How does Terraform locking work?
+81. What happens when two pipelines execute Terraform simultaneously?
+82. How would you troubleshoot a Terraform state lock?
+83. When is it safe to use terraform force-unlock?
+84. What is Terraform drift?
+85. How would you identify and resolve Terraform drift?
+86. How would you identify who manually changed an AWS resource?
+87. How would you use CloudTrail to investigate infrastructure changes?
+88. What is the difference between terraform plan and terraform plan -refresh-only?
+89. What is the difference between Terraform modules and root configuration?
+90. How would you structure reusable Terraform modules?
+91. How would you organise Terraform Cloud workspaces across development, staging, and production?
+92. How does Terraform authenticate with Terraform Cloud?
+93. How does AWS OIDC authentication work with Terraform?
+94. What is the difference between a Terraform Cloud API token and AWS credentials?
+95. How does AWS STS provide temporary credentials?
+96. How would you prevent credentials from being stored in Terraform variables?
+97. How would you ensure that the correct AWS account and IAM role are used by a deployment pipeline?
+5. CI/CD, DevSecOps and security
+98. How would you design an enterprise CI/CD pipeline using Jenkins?
+99. How would you implement CI/CD for ECS applications?
+100. How would you implement infrastructure deployment through Jenkins and Terraform?
+101. How would you integrate SonarQube into a pipeline?
+102. How would you integrate Trivy into CI/CD?
+103. How would you stop a pipeline if a Critical or High vulnerability is detected?
+104. How would you handle vulnerability exceptions and false positives?
+105. How would you integrate security scanning into Terraform pipelines?
+106. What is Checkov, and how does it work?
+107. What is the difference between SAST, DAST, and container image scanning?
+108. Have you worked with Amazon GuardDuty?
+109. What does Amazon GuardDuty detect?
+110. Have you worked with Amazon Inspector?
+111. What does Amazon Inspector scan?
+112. What is the difference between GuardDuty and Inspector?
+113. How would you implement security gates in a production deployment pipeline?
+114. How would you implement automated rollback following a failed deployment?
+115. How can AI help with vulnerability analysis and code review in CI/CD?
+116. How would you use AI agents to analyse security findings?
+117. What is the purpose of a SKILLS.md file in an AI-assisted engineering workflow?
+118. How would you provide context, steering instructions, and handover information to an AI agent?
+6. AWS storage, database and replication
+119. Does S3 replication happen in batches or for every object change?
+120. What is the difference between live S3 replication and S3 Batch Replication?
+121. What is Cross-Region Replication?
+122. How would you replicate existing objects in S3?
+123. What is S3 Replication Time Control?
+124. How does DynamoDB Global Tables work?
+125. How does a DynamoDB table in one AWS Region communicate with another Region?
+126. How does DynamoDB replication work across regions?
+127. How are concurrent updates handled in DynamoDB Global Tables?
+128. How would you migrate a 2 TB on-premises PostgreSQL database to AWS with minimal downtime?
+129. Would you choose RDS PostgreSQL or Aurora PostgreSQL, and why?
+130. What is the difference between RDS Multi-AZ and read replicas?
+131. What is Aurora Global Database?
+132. What is AWS DMS?
+133. How does full-load plus CDC migration work?
+134. How would you validate data after database migration?
+135. How would you handle rollback during a database migration?
+136. What is an R7g instance family?
+137. How do you choose an appropriate RDS instance size?
+138. How do developers create tables in RDS?
+139. How would you automate database schema changes through CI/CD?
+140. What are Flyway and Liquibase?
+141. How do you manage database credentials securely in a pipeline?
+142. How would you implement backward-compatible database schema changes?
+7. Observability, SRE and production troubleshooting
+143. How do you capture metrics, logs, and traces from EKS?
+144. What is OpenTelemetry?
+145. What is the role of the OpenTelemetry Collector?
+146. What is the difference between deploying an OpenTelemetry Collector as a DaemonSet and a Deployment?
+147. How do you export telemetry from EKS to Dynatrace?
+148. How do you use distributed tracing to identify application latency?
+149. How would you troubleshoot an application taking 30–60 seconds to respond?
+150. How would you determine whether latency is caused by the database, application, or infrastructure?
+151. How would you investigate SQS backlog and stuck background jobs?
+152. How would you troubleshoot Lambda throttling?
+153. How would you investigate failed Step Functions executions?
+154. How do you define SLI, SLO, and SLA?
+155. How do you create meaningful production alerts?
+156. How do you reduce alert noise?
+157. How would you handle a production SEV1 or SEV2 incident?
+158. How would you perform root-cause analysis after a production incident?
+159. How would you prevent recurrence of a production incident?
+8. Migration, architecture and technical leadership
+160. How would you migrate a legacy Java application from on-premises to AWS?
+161. When would you choose rehost, replatform, refactor, or retain?
+162. How would you migrate a legacy PostgreSQL database?
+163. How would you modernise an application without a major rewrite?
+164. How would you decide between EC2, ECS, EKS, and Lambda during modernisation?
+165. How would you design a cloud transformation roadmap?
+166. How would you optimise AWS infrastructure costs?
+167. How would you approach capacity planning for a production application?
+168. How would you design a secure and scalable cloud-native application?
+169. How would you communicate an AWS architecture decision to a client?
+170. How would you mentor a team adopting DevOps and SRE practices?
+9. Mock interview questions asked in our preparation
+These are the specific scenario-based questions I asked you during our mock interviews.
+Mock	Scenario
+CGI 1	Terraform drift: a resource was manually changed in AWS. How do you investigate and resolve it?
+CGI 2	ALB versus NLB: explain the differences and troubleshoot ALB 503 errors.
+CGI 3	EKS networking: pods are running but the application is inaccessible. How do you troubleshoot?
+CGI 4	Terraform locking: two pipelines attempt to run Terraform at the same time. What happens?
+CGI 5	AI-driven CI/CD: how would you integrate AI-assisted security analysis and code review into Jenkins?
+NESS 1	Architect a highly available three-tier application on AWS for 10,000 concurrent users.
+NESS 2	Migrate a 2 TB on-premises PostgreSQL database to AWS with minimal downtime.
+NESS 3	Modernise a legacy Java application with limited budget and no major rewrite.
+NESS 4	Choose ECS, EKS, Lambda, and Step Functions for a Java API, SQS worker, S3 file processor, and workflow.
+NESS 5	Troubleshoot an application where customer requests take 30–60 seconds and background jobs are failing.
+NESS 6	Design multi-AZ and multi-region disaster recovery with RPO 15 minutes and RTO one hour.
